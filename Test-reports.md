@@ -1,3 +1,5 @@
+Wed Nov 12 14:26:12 CET 2014 KVM-TEST New build failed 0 of totally 21 checks running on Linux includeOStestVM 3.13.0-39-generic Running VM using QEMU emulator version 2.1.50,:. No git issue for alfred.bratterud@hioa.no
+
 Building VM failed 5 times using Linux trident1 3.13.1-031301-generic
 
 Wed Nov 12 12:50:03 CET 2014 BARE METAL-TEST New build failed 0 of totally 21 checks running on Linux trident1 3.13.1-031301-generic. No git issue for alfred.bratterud@hioa.no
