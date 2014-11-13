@@ -1,2 +1,2 @@
-Thu Nov 13 17:35:03 CET 2014 BARE METAL-TEST New build failed 0 of totally 21 checks Network tests arping, ping and UDP passed. running on Linux trident1 3.13.1-031301-generic. No git issue for alfred.bratterud@hioa.no
+<Ethernet OUT> Transmitting 42 b, from 8:0:a:0:0:a -> 2:cd:0:4d:19:96. Type: 1544  Git issue for alfred.bratterud@hioa.no BuildBot 
 
