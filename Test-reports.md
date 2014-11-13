@@ -1,5 +1,7 @@
  Git issue for alfred.bratterud@hioa.no BuildBot 
 
+ Git issue for alfred.bratterud@hioa.no BuildBot 
+
 . No git issue for alfred.bratterud@hioa.no
 
 . No git issue for alfred.bratterud@hioa.no
