@@ -1,3 +1,5 @@
+ New build failed 0 of totally 21 checks Network test error:  No reply to ping from 10.0.0.10 No reply to udp from 10.0.0.10 running on Linux trident1 3.13.1-031301-generic Git issue for alfred.bratterud@hioa.no BuildBot 
+
  Git issue for alfred.bratterud@hioa.no BuildBot 
 
  Git issue for alfred.bratterud@hioa.no BuildBot 
