@@ -1,2 +1,2 @@
-<Ethernet OUT> Transmitting 42 b, from 8:0:a:0:0:a -> 2:cd:0:4d:19:96. Type: 1544  Git issue for alfred.bratterud@hioa.no BuildBot 
+Thu Nov 13 23:10:33 CET 2014 BARE METAL-TEST New build failed 0 of totally 21 checks Network test error:  No reply to ping from 10.0.0.10 No reply to udp from 10.0.0.10 running on Linux trident1 3.13.1-031301-generic
 
