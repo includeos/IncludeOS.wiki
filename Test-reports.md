@@ -1,3 +1,5 @@
+Thu Nov 13 14:40:02 CET 2014 BARE METAL-TEST New build failed 0 of totally 21 checks Network tests arping, ping and UDP passed. running on Linux trident1 3.13.1-031301-generic. No git issue for alfred.bratterud@hioa.no
+
 Thu Nov 13 13:35:03 CET 2014 BARE METAL-TEST New build failed 0 of totally 21 checks Network tests arping, ping and UDP passed. running on Linux trident1 3.13.1-031301-generic. No git issue for alfred.bratterud@hioa.no
 
 KVM-TEST Has tried 20 times to set up root access to includeOStestVM. Exits and restarts building. Trial 5 Building qemu VM from scratch failed 5 times using Linux trident1 3.13.1-031301-generic
