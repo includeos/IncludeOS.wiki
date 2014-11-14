@@ -1,3 +1,5 @@
+Fri Nov 14 14:30:03 CET 2014 BARE METAL-TEST  New build failed 0 of totally 21 checks Network test error:  No reply to ping from 10.0.0.10 No reply to udp from 10.0.0.10 testing IncludeOS_tests_v3.0.0-proto-6-gbc3adb2.img on Linux trident1 3.13.1-031301-generic Git issue for haugerud@hioa.no BuildBot 
+
 Fri Nov 14 12:00:04 CET 2014 BARE METAL-TEST  New build failed 0 of totally 0 checks Network test error:  No reply to arping from 192.168.122.10 No reply to ping from 192.168.122.10 No reply to udp from 192.168.122.10 testing IncludeOS_tests_v3.0.0-proto-4-g8ab8e51.img on Linux trident1 3.13.1-031301-generic Git issue for haugerud@hioa.no BuildBot 
 
  New build failed 0 of totally 21 checks Network test error:  No reply to ping from 10.0.0.10 No reply to udp from 10.0.0.10 testing IncludeOS_tests_v3.0.0-proto-4-g8ab8e51.img on Linux trident1 3.13.1-031301-generic Git issue for alfred.bratterud@hioa.no BuildBot 
