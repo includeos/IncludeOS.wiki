@@ -1,3 +1,5 @@
+Fri Nov 14 18:05:02 CET 2014 BARE METAL-TEST  New build failed 0 of totally 21 checks Network tests arping, ping and UDP passed. testing IncludeOS_tests_v3.0.0-proto-8-gbe67ac5.img on Linux trident1 3.13.1-031301-generic. No git issue for haugerud@hioa.no
+
 Fri Nov 14 15:30:59 CET 2014 BARE METAL-TEST  New build failed 0 of totally 21 checks Network tests arping, ping and UDP passed. testing IncludeOS_tests_v3.0.0-proto-8-gbe67ac5.img on Linux trident1 3.13.1-031301-generic. No git issue for haugerud@hioa.no
 
 Fri Nov 14 15:28:40 CET 2014 BARE METAL-TEST  New build failed 0 of totally 21 checks Network test error:  No reply to udp from 10.0.0.10 testing IncludeOS_tests_v3.0.0-proto-8-gbe67ac5.img on Linux trident1 3.13.1-031301-generic Git issue for haugerud@hioa.no BuildBot 
