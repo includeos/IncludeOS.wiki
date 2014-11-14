@@ -1,3 +1,6 @@
+Fri Nov 14 12:16:23 CET 2014 KVM-TEST Fri Nov 14 12:16:23 CET 2014 KVM-TEST
+ New build failed 0 of totally 0 checks Network test error:  No reply to arping from 192.168.122.10 No reply to ping from 192.168.122.10 No reply to udp from 192.168.122.10 testing IncludeOS_tests_v3.0.0-proto-6-gbc3adb2.img on Linux includeOStestVM 3.13.0-39-generic Running VM using QEMU emulator version 2.1.50,: haugerud@hioa.no BuildBot
+
 KVM-TEST Has tried 20 times to set up root access to includeOStestVM. Exits and restarts building. Trial 5 Building qemu VM from scratch failed 5 times using Linux trident1 3.13.1-031301-generic
 
 . No git issue for alfred.bratterud@hioa.no
