@@ -1,3 +1,6 @@
+Fri Nov 14 15:35:38 CET 2014 KVM-TEST Fri Nov 14 15:35:38 CET 2014 KVM-TEST
+ New build failed 0 of totally 21 checks Network tests arping, ping and UDP passed. testing IncludeOS_tests_v3.0.0-proto-8-gbe67ac5.img on Linux includeOStestVM 3.13.0-39-generic Running VM using QEMU emulator version 2.1.50,:. No git issue for haugerud@hioa.no
+
 Fri Nov 14 12:16:23 CET 2014 KVM-TEST Fri Nov 14 12:16:23 CET 2014 KVM-TEST
  New build failed 0 of totally 0 checks Network test error:  No reply to arping from 192.168.122.10 No reply to ping from 192.168.122.10 No reply to udp from 192.168.122.10 testing IncludeOS_tests_v3.0.0-proto-6-gbc3adb2.img on Linux includeOStestVM 3.13.0-39-generic Running VM using QEMU emulator version 2.1.50,: haugerud@hioa.no BuildBot
 
