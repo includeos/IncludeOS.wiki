@@ -1,3 +1,5 @@
+KVM-TEST Has tried 20 times to set up root access to includeOStestVM. Exits and restarts building. Trial 5 Building qemu VM from scratch failed 5 times using Linux trident1 3.13.1-031301-generic
+
 Fri Nov 14 15:35:38 CET 2014 KVM-TEST Fri Nov 14 15:35:38 CET 2014 KVM-TEST
  New build failed 0 of totally 21 checks Network tests arping, ping and UDP passed. testing IncludeOS_tests_v3.0.0-proto-8-gbe67ac5.img on Linux includeOStestVM 3.13.0-39-generic Running VM using QEMU emulator version 2.1.50,:. No git issue for haugerud@hioa.no
 
