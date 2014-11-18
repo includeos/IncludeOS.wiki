@@ -1,3 +1,6 @@
+Tue Nov 18 01:32:43 CET 2014 KVM-TEST
+ New build failed 0 of totally 21 checks Network tests arping, ping and UDP passed. testing IncludeOS_tests_v3.0.0-proto-12-g88396c6.img on Linux includeOStestVM 3.13.0-39-generic Running VM using QEMU emulator version 2.0.0:. No git issue for alfred.bratterud@hioa.no
+
 Mon Nov 17 11:50:42 CET 2014 KVM-TEST Mon Nov 17 11:50:42 CET 2014 KVM-TEST
  New build failed 0 of totally 21 checks Network tests arping, ping and UDP passed. testing IncludeOS_tests_v3.0.0-proto-9-g701b4bf.img on Linux includeOStestVM 3.13.0-39-generic Running VM using QEMU emulator version 2.1.50,:. No git issue for haugerud@hioa.no
 
