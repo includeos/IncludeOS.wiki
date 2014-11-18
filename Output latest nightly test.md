@@ -1,4 +1,4 @@
-'''
+```
 >> Updating emacs tags 
 find ../ -name "*.[hc]pp" | grep -v ".*\#.*" | etags -
 
@@ -216,4 +216,4 @@ echo Hello | /bin/nc -w 2 -u 10.0.0.10 8080
 
 You said: 'Hello
 ' 
-'''
+```
