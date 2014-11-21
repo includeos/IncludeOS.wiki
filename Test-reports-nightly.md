@@ -1,3 +1,6 @@
+Fri Nov 21 01:34:07 CET 2014 KVM-TEST
+ New build failed 0 of totally 21 checks Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.0.0-proto-13-g07e3b50.img on Linux includeOStestVM 3.13.0-39-generic. Running IncludeOS-VM using QEMU emulator version 2.0.0. Running Ubuntu-VM using QEMU emulator version 2.1.50,:. No git issue for alfred.bratterud@hioa.no
+
 Thu Nov 20 16:10:12 CET 2014 KVM-TEST
  New build failed 0 of totally 21 checks Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.0.0-proto-13-g07e3b50.img on Linux includeOStestVM 3.13.0-39-generic. Running IncludeOS-VM using QEMU emulator version 2.0.0. Running Ubuntu-VM using QEMU emulator version 2.1.50,:. No git issue for alfred.bratterud@hioa.no
 
