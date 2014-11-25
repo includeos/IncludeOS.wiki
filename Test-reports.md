@@ -1,3 +1,5 @@
+Tue Nov 25 20:30:03 CET 2014 BARE METAL-TEST  New build success! All 21 checks passed! Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.1.0-proto-1-g40a80fd.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.0.0 (Debian 2.0.0+dfsg-2ubuntu1.6). Memory usage: RSS=11160. No git issue for alfred.bratterud@hioa.no
+
 Tue Nov 25 13:05:03 CET 2014 BARE METAL-TEST  New build failed 0 of totally 21 checks Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.1.0-proto.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.50.. No git issue for alfred.bratterud@hioa.no
 
 Tue Nov 25 10:20:03 CET 2014 BARE METAL-TEST  New build failed 0 of totally 21 checks Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.0.0-proto-19-g267c96d.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.50.. No git issue for alfred.bratterud@hioa.no
