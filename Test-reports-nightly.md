@@ -1,3 +1,6 @@
+Wed Nov 26 01:34:13 CET 2014 KVM-TEST
+ New build success! All 0 checks passed! Network test error:  No reply to arping from 10.0.0.10 No reply to ping from 10.0.0.10 No reply to udp from 10.0.0.10 Testing IncludeOS_tests_v3.1.0-proto-2-g52a2d5d.img on Linux includeOStestVM 3.13.0-40-generic. Running IncludeOS-VM using QEMU emulator version 2.0.0 (Debian 2.0.0+dfsg-2ubuntu1.7). Memory usage: RSS= Running Ubuntu-VM using QEMU emulator version 2.0.0 alfred.bratterud@hioa.no BuildBot
+
 Tue Nov 25 20:30:38 CET 2014 KVM-TEST
  New build success! All 0 checks passed! Network test error:  No reply to arping from 10.0.0.10 No reply to ping from 10.0.0.10 No reply to udp from 10.0.0.10 Testing IncludeOS_tests_v3.1.0-proto-1-g40a80fd.img on Linux includeOStestVM 3.13.0-40-generic. Running IncludeOS-VM using QEMU emulator version 2.0.0 (Debian 2.0.0+dfsg-2ubuntu1.7). Memory usage: RSS= Running Ubuntu-VM using QEMU emulator version 2.0.0 alfred.bratterud@hioa.no BuildBot
 
