@@ -1,3 +1,5 @@
+Mon Dec  1 14:05:02 CET 2014 BARE METAL-TEST Test error  New build failed 3 of totally 3 checks Network test error:  No reply to arping from 10.0.0.10 No reply to ping from 10.0.0.10 No reply to udp from 10.0.0.10 Testing IncludeOS_tests_v3.1.0-proto-14-g3ea1b4d.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.0.0 (Debian 2.0.0+dfsg-2ubuntu1.6). Memory usage: RSS= Git issue for haugerud@hioa.no BuildBot 
+
 Mon Dec  1 13:00:03 CET 2014 BARE METAL-TEST  New build success! All 3 checks passed! Network tests arping, ping and UDP passed. Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.0.0 (Debian 2.0.0+dfsg-2ubuntu1.6). Memory usage: RSS=. No git issue for haugerud@hioa.no
 
 Mon Dec  1 12:55:02 CET 2014 BARE METAL-TEST  New build success! All 3 checks passed! Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.1.0-proto-7-g4d70da2-dirty.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.0.0 (Debian 2.0.0+dfsg-2ubuntu1.6). Memory usage: RSS=17572. No git issue for haugerud@hioa.no
