@@ -1,3 +1,5 @@
+Mon Dec  1 11:35:03 CET 2014 BARE METAL-TEST  New build success! All 24 checks passed! Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.1.0-proto-7-g4d70da2-dirty.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.0.0 (Debian 2.0.0+dfsg-2ubuntu1.6). Memory usage: RSS=15516. No git issue for haugerud@hioa.no
+
 Mon Dec  1 11:30:03 CET 2014 BARE METAL-TEST  New build success! All 24 checks passed! Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.1.0-proto-7-g4d70da2-dirty.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.0.0 (Debian 2.0.0+dfsg-2ubuntu1.6). Memory usage: RSS=15516. No git issue for haugerud@hioa.no
 
 Mon Dec  1 11:25:03 CET 2014 BARE METAL-TEST  New build success! All 24 checks passed! Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.1.0-proto-7-g4d70da2-dirty.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.0.0 (Debian 2.0.0+dfsg-2ubuntu1.6). Memory usage: RSS=15520. No git issue for haugerud@hioa.no
