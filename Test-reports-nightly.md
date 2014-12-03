@@ -1,3 +1,6 @@
+Wed Dec  3 01:39:37 CET 2014 KVM-TEST Test error
+ New build failed 3 of totally 3 checks Network test error:  No reply to arping from 10.0.0.10 No reply to ping from 10.0.0.10 No reply to udp from 10.0.0.10 Testing IncludeOS_tests_v3.1.0-proto-21-g6a128a3-dirty.img on Linux includeOStestVM 3.13.0-40-generic. Running IncludeOS-VM using QEMU emulator version 2.0.0 (Debian 2.0.0+dfsg-2ubuntu1.7). Memory usage: RSS= Running Ubuntu-VM using QEMU emulator version 2.0.0 haugerud@hioa.no BuildBot
+
 KVM-TEST Compile error
  make: *** [kernel_start.o] Error 1 Testing  on Linux includeOStestVM 3.13.0-40-generic. Running IncludeOS-VM using QEMU emulator version 2.0.0 (Debian 2.0.0+dfsg-2ubuntu1.7). Tue Dec  2 03:15:09 CET 2014 Running Ubuntu-VM using QEMU emulator version 2.0.0 haugerud@hioa.no BuildBot
 
