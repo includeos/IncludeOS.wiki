@@ -1,3 +1,6 @@
+Sun Jan  4 01:32:34 CET 2015 KVM-TEST
+ New build success! All 24 checks passed! Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.1.1-proto-19-g145d464-dirty.img on Linux includeOStestVM 3.13.0-43-generic. Running IncludeOS-VM using . Memory usage: RSS=22324 Running Ubuntu-VM using QEMU emulator version 2.0.0. No git issue for haugerud@hioa.no
+
 KVM-TEST Compile error
  make: *** [kernel_start.o] Error 127 Testing  on Linux includeOStestVM 3.13.0-43-generic. Running IncludeOS-VM using . Sat Jan  3 04:42:52 CET 2015 Running Ubuntu-VM using QEMU emulator version 2.0.0 haugerud@hioa.no BuildBot
 
