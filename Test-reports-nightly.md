@@ -1,3 +1,6 @@
+Fri Apr 17 01:35:10 CEST 2015 KVM-TEST
+ New build success! All 24 checks passed! Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.2.1-proto-35-g537a7ed-dirty.img on Linux includeOStestVM 3.13.0-49-generic. Running IncludeOS-VM using . Memory usage: RSS=28716 Running Ubuntu-VM using QEMU emulator version 2.0.0. No git issue for haugerud@hioa.no
+
 Thu Apr 16 01:35:42 CEST 2015 KVM-TEST
  New build success! All 24 checks passed! Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.2.1-proto-35-g537a7ed-dirty.img on Linux includeOStestVM 3.13.0-49-generic. Running IncludeOS-VM using . Memory usage: RSS=25756 Running Ubuntu-VM using QEMU emulator version 2.0.0. No git issue for haugerud@hioa.no
 
