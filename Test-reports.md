@@ -1,3 +1,5 @@
+Tue Apr 21 14:40:03 CEST 2015 BARE METAL-TEST  New build success! All 24 checks passed! Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.2.1-proto-35-g537a7ed-dirty.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Memory usage: RSS=. No git issue for haugerud@hioa.no
+
 BARE METAL-TEST Compile error  make: Nothing to be done for `stripped'. Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Tue Apr 14 23:50:05 CEST 2015 Git issue for haugerud@hioa.no BuildBot 
 
 Sun Feb 22 22:10:08 CET 2015 BARE METAL-TEST  New build success! All 24 checks passed! Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.2.1-proto-28-g7da3f95-dirty.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Memory usage: RSS=20880. No git issue for haugerud@hioa.no
