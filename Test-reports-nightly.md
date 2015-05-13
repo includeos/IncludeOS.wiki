@@ -1,3 +1,6 @@
+Thu May 14 01:36:19 CEST 2015 KVM-TEST
+ New build success! All 24 checks passed! Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.2.1-proto-40-g3691a48-dirty.img on Linux includeOStestVM 3.13.0-52-generic. Running IncludeOS-VM using . Memory usage: RSS=28840 Running Ubuntu-VM using QEMU emulator version 2.0.0. No git issue for haugerud@hioa.no
+
 Wed May 13 01:00:03 CEST 2015 KVM-TEST Building qemu VM from scratch failed 5 times using Linux trident1 3.13.1-031301-generic virt-install not starting, something went wrong. Exits and restarts building. Trial 5 Author of latest commit: you@example.com
 
 Tue May 12 01:00:04 CEST 2015 KVM-TEST Building qemu VM from scratch failed 5 times using Linux trident1 3.13.1-031301-generic virt-install not starting, something went wrong. Exits and restarts building. Trial 5 Author of latest commit: you@example.com
