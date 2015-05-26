@@ -1,3 +1,6 @@
+Wed May 27 01:34:28 CEST 2015 KVM-TEST
+ New build success! All 24 checks passed! Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.2.1-proto-40-g3691a48-dirty.img on Linux includeOStestVM 3.13.0-53-generic. Running IncludeOS-VM using . Memory usage: RSS=28836 Running Ubuntu-VM using QEMU emulator version 2.0.0. No git issue for haugerud@hioa.no
+
 Tue May 26 01:55:37 CEST 2015 KVM-TEST
  New build success! All 24 checks passed! Network tests arping, ping and UDP passed. Testing IncludeOS_tests_v3.2.1-proto-40-g3691a48-dirty.img on Linux includeOStestVM 3.13.0-53-generic. Running IncludeOS-VM using . Memory usage: RSS=25984 Running Ubuntu-VM using QEMU emulator version 2.0.0. No git issue for haugerud@hioa.no
 
