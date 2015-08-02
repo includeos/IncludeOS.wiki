@@ -1,4 +1,7 @@
 KVM-TEST Compile error
+ make: *** [kernel_start.o] Error 1 Testing  on Linux includeOStestVM 3.13.0-61-generic. Running IncludeOS-VM using . Mon Aug  3 01:34:15 CEST 2015 Running Ubuntu-VM using QEMU emulator version 2.0.0 haugerud@hioa.no BuildBot
+
+KVM-TEST Compile error
  make: *** [kernel_start.o] Error 1 Testing  on Linux includeOStestVM 3.13.0-61-generic. Running IncludeOS-VM using . Sun Aug  2 01:32:58 CEST 2015 Running Ubuntu-VM using QEMU emulator version 2.0.0 haugerud@hioa.no BuildBot
 
 KVM-TEST Compile error
