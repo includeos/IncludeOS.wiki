@@ -1,5 +1,7 @@
  Running Ubuntu-VM using QEMU emulator version 2.0.0. No git issue for haugerud@hioa.no
 
+ Running Ubuntu-VM using QEMU emulator version 2.0.0. No git issue for haugerud@hioa.no
+
 KVM-TEST Compile error
  make: *** [kernel_start.o] Error 1 Testing  on Linux includeOStestVM 3.13.0-62-generic. Running IncludeOS-VM using . Fri Aug 28 01:34:32 CEST 2015 Running Ubuntu-VM using QEMU emulator version 2.0.0 haugerud@hioa.no BuildBot
 
