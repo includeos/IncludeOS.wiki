@@ -1,4 +1,7 @@
 KVM-TEST Compile error
+ make: *** [crt/cxxabi/cxa_handlers.o] Error 127 Testing  on Linux includeOStestVM 3.13.0-63-generic. Running IncludeOS-VM using . Wed Sep  9 01:35:25 CEST 2015 Running Ubuntu-VM using QEMU emulator version 2.0.0 haugerud@hioa.no BuildBot
+
+KVM-TEST Compile error
  make: *** [crt/cxxabi/cxa_vector.o] Error 127 Testing  on Linux includeOStestVM 3.13.0-63-generic. Running IncludeOS-VM using . Tue Sep  8 01:35:35 CEST 2015 Running Ubuntu-VM using QEMU emulator version 2.0.0 haugerud@hioa.no BuildBot
 
 KVM-TEST Compile error
