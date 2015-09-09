@@ -1,3 +1,5 @@
+BARE METAL-TEST Compile error  make: *** [crt/cxxabi/cxa_exception_storage.o] Error 127 Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Wed Sep  9 21:20:02 CEST 2015 Git issue for haugerud@hioa.no BuildBot 
+
 BARE METAL-TEST Compile error  make: *** [crt/cxxabi/cxa_exception_storage.o] Error 127 Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Wed Sep  9 15:55:04 CEST 2015 Git issue for haugerud@hioa.no BuildBot 
 
 BARE METAL-TEST Compile error  make: *** [crt/cxxabi/cxa_exception_storage.o] Error 127 Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Wed Sep  9 13:50:03 CEST 2015 Git issue for haugerud@hioa.no BuildBot 
