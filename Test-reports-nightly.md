@@ -1,3 +1,5 @@
+Fri Sep 11 01:00:28 CEST 2015 KVM-TEST Building qemu VM from scratch failed 5 times using Linux trident1 3.13.1-031301-generic virt-install not starting, something went wrong. Exits and restarts building. Trial 5 Author of latest commit: you@example.com
+
 KVM-TEST Compile error
  make: *** [crt/cxxabi/private_typeinfo.o] Error 127 Testing  on Linux includeOStestVM 3.13.0-63-generic. Running IncludeOS-VM using . Thu Sep 10 01:25:31 CEST 2015 Running Ubuntu-VM using QEMU emulator version 2.0.0 haugerud@hioa.no BuildBot
 
