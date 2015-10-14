@@ -1,3 +1,5 @@
+make: *** [test] Error 1 trident1: Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Wed Oct 14 13:35:03 CEST 2015 Git issue for haugerud@hioa.no BuildBot 
+
 make: *** [test] Error 1 trident1: Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Wed Oct 14 11:50:03 CEST 2015 Git issue for haugerud@hioa.no BuildBot 
 
 make: *** [test] Error 1 trident1: Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Wed Oct 14 10:30:03 CEST 2015 Git issue for haugerud@hioa.no BuildBot 
