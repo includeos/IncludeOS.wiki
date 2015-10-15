@@ -1,3 +1,5 @@
+make: *** [crt/cxxabi/cxa_exception_storage.o] Error 127 trident1: Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Thu Oct 15 12:25:02 CEST 2015 Git issue for haugerud@hioa.no BuildBot 
+
 make: *** [test] Error 1 trident1: Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Wed Oct 14 14:45:03 CEST 2015 Git issue for haugerud@hioa.no BuildBot 
 
 make: *** [test] Error 1 trident1: Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Wed Oct 14 13:35:03 CEST 2015 Git issue for haugerud@hioa.no BuildBot 
