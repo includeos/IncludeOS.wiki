@@ -1,3 +1,5 @@
+Thu Oct 15 13:25:03 CEST 2015 BARE METAL-TEST Test error  New build failed 3 of totally 3 checks Network test error:  No reply to arping from 10.0.0.10 No reply to ping from 10.0.0.10 No reply to udp from 10.0.0.10 Testing IncludeOS_tests_v3.3.0-proto-37-gc86abe4.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Memory usage: RSS= Git issue for haugerud@hioa.no BuildBot 
+
 make: *** [crt/cxxabi/cxa_exception_storage.o] Error 127 trident1: Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Thu Oct 15 12:25:02 CEST 2015 Git issue for haugerud@hioa.no BuildBot 
 
 make: *** [test] Error 1 trident1: Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Wed Oct 14 14:45:03 CEST 2015 Git issue for haugerud@hioa.no BuildBot 
