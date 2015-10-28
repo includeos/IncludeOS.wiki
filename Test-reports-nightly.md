@@ -1,3 +1,5 @@
+make: *** [crt/cxxabi/stdexcept.o] Error 127 includeOSBareMetaltestVM: Testing  on Linux includeOSBareMetaltestVM 3.13.0-66-generic. Running IncludeOS-VM using . Wed Oct 28 18:38:55 CET 2015 Running Ubuntu-VM using QEMU emulator version 2.0.0 haugerud@hioa.no BuildBot
+
 on. 28. okt. 17:10:17 +0100 2015 KVM-TEST Building qemu VM from scratch failed 5 times using Linux trident1 3.13.1-031301-generic virt-install not starting, something went wrong. Exits and restarts building. Trial 4 Author of latest commit: you@example.com
 
 on. 28. okt. 16:26:15 +0100 2015 KVM-TEST Building qemu VM from scratch failed 5 times using Linux trident1 3.13.1-031301-generic virt-install not starting, something went wrong. Exits and restarts building. Trial 5 Author of latest commit: you@example.com
