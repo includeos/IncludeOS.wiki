@@ -1,3 +1,5 @@
+to. 29. okt. 16:22:43 +0100 2015 KVM-TEST Building qemu VM from scratch failed 5 times using Linux trident1 3.13.1-031301-generic virt-install not starting, something went wrong. Exits and restarts building. Trial 5 Author of latest commit: you@example.com
+
 Thu Oct 29 01:38:30 CET 2015 KVM-TEST Test error
  New build failed 3 of totally 3 checks Network test error:  No reply to arping from 10.0.0.10 No reply to ping from 10.0.0.10 No reply to udp from 10.0.0.10 Testing  on Linux includeOSBareMetaltestVM 3.13.0-66-generic. Running IncludeOS-VM using . Memory usage: RSS= Running Ubuntu-VM using QEMU emulator version 2.0.0 haugerud@hioa.no BuildBot
 
