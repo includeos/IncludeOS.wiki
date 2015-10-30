@@ -1,4 +1,4 @@
-Thu Oct 29 16:15:05 CET 2015 BARE METAL-TEST  New build success! All 19 checks passed! Network tests arping and ping passed. Testing test_service.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Memory usage: RSS=15184. No git issue for haugerud@hioa.no
+Fri Oct 30 12:35:04 CET 2015 BARE METAL-TEST  New build success! All 19 checks passed! Network tests arping and ping passed. Testing test_service.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Memory usage: RSS=15176. No git issue for alfred.bratterud@hioa.no
 
 Thu Oct 29 13:05:03 CET 2015 BARE METAL-TEST Test error  New build failed 3 of totally 3 checks Network test error:  No reply to arping from 10.0.0.42 No reply to ping from 10.0.0.42 No reply to udp from 10.0.0.42 Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Memory usage: RSS= Git issue for haugerud@hioa.no BuildBot 
 
