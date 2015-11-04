@@ -1,3 +1,5 @@
+Wed Nov  4 15:05:04 CET 2015 BARE METAL-TEST  New build success! All 19 checks passed! Network tests arping and ping passed. Testing test_service.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Memory usage: RSS=27732. No git issue for haugerud@hioa.no
+
 make: *** [crt/cxxabi/cxa_default_handlers.o] Error 1 trident1: Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Tue Nov  3 16:40:05 CET 2015 Git issue for alfred.bratterud@hioa.no BuildBot 
 
 make: *** [crt/cxxabi/cxa_default_handlers.o] Error 1 trident1: Testing  on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Tue Nov  3 15:30:05 CET 2015 Git issue for alfred.bratterud@hioa.no BuildBot 
