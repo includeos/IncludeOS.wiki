@@ -1,2 +1,2 @@
-### Testing sidebars
-Possibly more info here
+### Shortcuts
+* [FAQ](FAQ)
