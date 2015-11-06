@@ -1,3 +1,5 @@
+Fri Nov  6 10:35:03 CET 2015 BARE METAL-TEST  New build success! All 19 checks passed! Network tests arping and ping passed. Testing test_service.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Memory usage: RSS=28016. No git issue for alfred.bratterud@hioa.no
+
 Fri Nov  6 10:25:03 CET 2015 BARE METAL-TEST  New build success! All 19 checks passed! Network tests arping and ping passed. Testing test_service.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Memory usage: RSS=27996. No git issue for alfred.bratterud@hioa.no
 
 Fri Nov  6 01:35:03 CET 2015 BARE METAL-TEST  New build success! All 19 checks passed! Network tests arping and ping passed. Testing test_service.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Memory usage: RSS=24964. No git issue for alfred.bratterud@hioa.no
