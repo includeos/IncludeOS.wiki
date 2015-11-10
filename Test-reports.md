@@ -1,3 +1,5 @@
+Tue Nov 10 16:00:04 CET 2015 BARE METAL-TEST Test error  New build failed 2 of totally 2 checks Network test error:  No reply to arping from 10.0.0.42 No reply to ping from 10.0.0.42 Testing test_service.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Memory usage: RSS= Git issue for alfred.bratterud@hioa.no BuildBot 
+
 Tue Nov 10 15:40:03 CET 2015 BARE METAL-TEST Test error  New build failed 2 of totally 2 checks Network test error:  No reply to arping from 10.0.0.42 No reply to ping from 10.0.0.42 Testing test_service.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Memory usage: RSS= Git issue for alfred.bratterud@hioa.no BuildBot 
 
 Tue Nov 10 15:25:03 CET 2015 BARE METAL-TEST Test error  New build failed 2 of totally 2 checks Network test error:  No reply to arping from 10.0.0.42 No reply to ping from 10.0.0.42 Testing test_service.img on Linux trident1 3.13.1-031301-generic. Running IncludeOS-VM using QEMU emulator version 2.1.92. Memory usage: RSS= Git issue for alfred.bratterud@hioa.no BuildBot 
