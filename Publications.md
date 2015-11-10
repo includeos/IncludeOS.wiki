@@ -1,7 +1,7 @@
-# Papers related to IncludeOS
+### Papers related to IncludeOS
 
-### Initial IncludeOS paper, 2015
+**Initial IncludeOS paper, 2015**
 * Bratterud, A.; Walla, A.; Haugerud, H.; Engelstad; P.E., Begnum, K., "IncludeOS: a resource efficient unikernel for cloud services". in *Cloud Computing Technology and Science (CloudCom), 2015 IEEE 7th International Conference on* (To appear)
 
-### Motivating paper, 2013
+**Motivating paper, 2013**
 * Bratterud, A.; Haugerud, H., "Maximizing Hypervisor Scalability using Minimal Virtual Machines": See [IEEE Explore for abstract and citation details](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6753801)
