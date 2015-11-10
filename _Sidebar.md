@@ -1,4 +1,4 @@
-### Shortcuts
+### Quick links
 * System overview
   * [The Build and Boot process](The-Build-and-Boot-process)
 * Getting started
