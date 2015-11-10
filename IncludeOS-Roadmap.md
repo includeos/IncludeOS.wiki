@@ -1,0 +1,1 @@
+**Immediate goal:** As soon as possible, become "Node++" - enable people to develop tiny, self-contained, Node.js-style web services, with RESTful API's, in highly efficient C++.
