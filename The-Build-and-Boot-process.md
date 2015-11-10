@@ -1,8 +1,10 @@
 ### The build process:
-  1. Installing IncludeOS means building a static library `os.a`, and putting it in `$INCLUDEOS_HOME` along with all the public os-headers (the "IncludeOS ABI"), which is what you'll be including in the service.
-  2. When the service gets built it will turn into object files, which gets statically linked with the os-library and other libraries. Only the objects actually needed by the service will be linked, turning it all into one minimal elf-binary, `your_service`, with OS included.
-  4. The utility `./vmbuild` (which was also compiled if needed) combines the installed bootloader and `your_service` into a disk image called `your_service.img`. At this point the bootloader gets the size and location of the service hardcoded into it.
-  5. Now Qemu can start with that image as hard disk.
+  1. Installing IncludeOS means building all the OS components, such as [IRQ manager](../tree/master/api/class_irq_manager.hpp), [PCI manager](../tree/master/api/class_pci_manager.hpp), [PIT-Timers](../tree/master/api/class_pit.hpp) and [Device Driver(s)](../tree/master/api/class_nic.hpp), combining them into a static library `os.a` using GNU `ar`, and putting it in `$INCLUDEOS_HOME` along with all the public os-headers (the "IncludeOS API"). This is what you'll be including parts of, into the service.
+  2. When the service gets built it will turn into object files, which eventually gets statically linked with the os-library and other libraries. Only the objects actually needed by the service will be linked, turning it all into one minimal elf-binary, `your_service`, with OS included.
+  4. The utility [vmbuild](../tree/master/vmbuild) utility combines the [bootloader](../tree/master/boot/bootloader.asm) and `your_service` binary into a disk image called `your_service.img`. At this point the bootloader gets the size and location of the service hardcoded into it.
+  5. Now Qemu can start directly, with that image as hard disk, either directly from the command-line, using our convenience-script, or via libvirt/virsh.
+  6. To run with virtualbox, the image has to be converted into a supported format, such as `vdi`. This is easily done in one command with the `qemu-img`-tool, that comes with Qemu. We have a script for that too.
+
 
 Inspect the [Makefile](../tree/master/src/Makefile) and [linker script, linker.ld](../tree/master/src/linker.ld) for more information about how the build happens, and [vmbuild/vmbuild.cpp](../tree/master/vmbuild/vmbuild.cpp) for how the image gets constructed.
 
