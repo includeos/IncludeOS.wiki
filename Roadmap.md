@@ -13,6 +13,7 @@ Become "Node++": enable people to develop tiny, self-contained, Node.js-style we
   2. MongoDB
 * RESTful API framework
 * TLS
+* Open-stack deployment tool
 
 ### Further goals
 * Multi-core support
