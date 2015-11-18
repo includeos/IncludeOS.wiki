@@ -1,3 +1,5 @@
+make: *** [crt/cxxabi/private_typeinfo.o] Error 1 includeOSNestedTestVM: Testing  on Linux includeOSNestedTestVM 3.13.0-68-generic. Running IncludeOS-VM using . Wed Nov 18 01:48:05 CET 2015 Running Ubuntu-VM using QEMU emulator version 2.0.0 alfred.bratterud@hioa.no BuildBot
+
 Tue Nov 17 01:47:28 CET 2015 KVM-TEST
  New build success! All 19 checks passed! Network tests arping and ping passed. Testing test_service.img on Linux includeOSNestedTestVM 3.13.0-68-generic. Running IncludeOS-VM using . Memory usage: RSS=27096 Running Ubuntu-VM using QEMU emulator version 2.0.0. No git issue for alfred.bratterud@hioa.no
 
