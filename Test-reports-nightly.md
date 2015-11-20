@@ -1,3 +1,5 @@
+fr. 20. nov. 13:14:00 +0100 2015 KVM-TEST Building qemu VM from scratch failed 5 times using Linux trident1 3.13.1-031301-generic fr. 20. nov. 12:00:29 +0100 2015 KVM-TEST Building qemu VM from scratch failed 5 times using Linux trident1 3.13.1-031301-generic virt-install not starting, something went wrong. Exits and restarts building. Trial 3 Author of latest commit: haugerud@hioa.no Author of latest commit: haugerud@hioa.no
+
 fr. 20. nov. 12:00:29 +0100 2015 KVM-TEST Building qemu VM from scratch failed 5 times using Linux trident1 3.13.1-031301-generic virt-install not starting, something went wrong. Exits and restarts building. Trial 3 Author of latest commit: haugerud@hioa.no
 
 fr. 20. nov. 11:08:21 +0100 2015 KVM-TEST Building qemu VM from scratch failed 5 times using Linux trident1 3.13.1-031301-generic virt-install not starting, something went wrong. Exits and restarts building. Trial 5 Author of latest commit: haugerud@hioa.no
