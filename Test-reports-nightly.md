@@ -1,3 +1,6 @@
+Tue Nov 24 01:40:03 CET 2015 KVM-TEST
+ New build success! All 19 checks passed! Network tests arping and ping passed. Testing test_service.img on Linux includeOSNestedTestVM 3.13.0-68-generic. Running IncludeOS-VM using . Memory usage: RSS=22296 Running Ubuntu-VM using QEMU emulator version 2.0.0. No git issue for haugerud@hioa.no
+
 Mon Nov 23 01:40:41 CET 2015 KVM-TEST
  New build success! All 19 checks passed! Network tests arping and ping passed. Testing test_service.img on Linux includeOSNestedTestVM 3.13.0-68-generic. Running IncludeOS-VM using . Memory usage: RSS=24340 Running Ubuntu-VM using QEMU emulator version 2.0.0. No git issue for haugerud@hioa.no
 
