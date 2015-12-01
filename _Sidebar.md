@@ -7,4 +7,5 @@
   * Creating your first IncludeOS service
 * [Publications](Publications)
 * [Roadmap](Roadmap)
+* [Acknowledgements](Acknowledgements)
 * [FAQ](FAQ)
