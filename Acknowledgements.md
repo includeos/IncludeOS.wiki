@@ -2,7 +2,9 @@
 It's hard to create an operating system from scratch - especially the parts where you talk directly to hardware. I don't think I could have done this without [SanOS](http://www.jbox.dk/sanos/), (C) Michael Ringgaard. Especially the [nicely annotated code](http://www.jbox.dk/sanos/source/), with cross-links, was an invaluable resource.
 
 **Note:**
-We initially planned to just port a lot of stuff from SanOS, and indeed certain pieces of code such as PIC- and PCI-code was included in the IncludeOS repository. However, that code should now all be removed. Partly because we're now trying to make our codebase conform to the [Jedi Council Core C++ guidelines](https://github.com/isocpp/CppCoreGuidelines)* and partly because the design of IncludeOS is radically different from SanOS, making it harder and harder to get the pieces to fit.
+We initially planned to just port a lot of stuff from SanOS, and indeed certain pieces of code such as PIC- and PCI-code was included in the IncludeOS repository. However, that code should now all be removed. Partly because we're now trying to make our codebase conform to the [Jedi Council Core C++ guidelines](https://github.com/isocpp/CppCoreGuidelines) and partly because the design of IncludeOS is radically different from SanOS, making it harder and harder to get the pieces to fit. 
+
+Nevertheless, Michael Ringgaard is awesome.
 
 ### Oslo and Akershus University College of Applied Science
 Both the faculty of Technology, Art and Design and the central research administration have provided funding for the project. Tor-Einar Edvardsen and Anne Bjørtuft have been especially helpful and supportive. 
@@ -22,3 +24,5 @@ Some contributions are not directly visible in code. The [NSA research group](ht
 ### Master's students
 There are also a lot of master students at the NetSys masters programme, working on projects related IncludeOS. We'll try to make a list here, as their thesis take shape.
 
+### Others
+Thanks to [the legend Bjarne Stroustrup](http://www.stroustrup.com/) for very encouraging words early on. I'm afraid IncludeOS is on a galaxy far far away from the [Jedi Council guidelines](https://github.com/isocpp/CppCoreGuidelines), but we'll try our best to get there in time. Really, we will.
