@@ -1,5 +1,7 @@
 ### Current goal:
-Become "Node++": enable people to develop tiny, self-contained, Node.js-style web services, with RESTful API's, in a highly efficient C++. IncludeOS is a perfect match for [immutable infrastructure](http://radar.oreilly.com/2015/06/an-introduction-to-immutable-infrastructure.html) and [micro service](https://en.wikipedia.org/wiki/Microservices) architectures.
+Become "Node++": enable people to develop tiny, self-contained, Node.js-style web services, with RESTful API's, in a highly efficient C++. 
+
+IncludeOS is a perfect match for [immutable infrastructure](http://radar.oreilly.com/2015/06/an-introduction-to-immutable-infrastructure.html) and [micro service](https://en.wikipedia.org/wiki/Microservices) architectures. We also want to demonstrate that our approach to OS design is inherently more secure than classical operating systems: you can't attack what isn't there.
 
 ### Projects 2016
 * Complete IP4-stack, including ethernet, ARP, UDP, TCP, ICMP and DHCP
