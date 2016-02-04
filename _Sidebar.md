@@ -7,5 +7,6 @@
   * Creating your first IncludeOS service
 * [Publications](Publications)
 * [Roadmap](Roadmap)
+* [Jenkins CI](Jenkins-CI)
 * [Acknowledgements](Acknowledgements)
 * [FAQ](FAQ)
