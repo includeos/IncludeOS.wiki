@@ -1,0 +1,3 @@
+## Using VirtualBox for development
+  * VirtualBox does not support nested virtualization (a [ticket](https://www.virtualbox.org/ticket/4032) has been open for 5 years). This means you can't use the kvm module to run IncludeOS from inside virtualbox, but you can use Qemu directly, so developing for IncludeOS in a virtualbox VM works. It will be slower, but a small VM still boots in no time. For this reason, this install script does not require kvm or nested virtualization.
+  * You might want to install Virtual box vbox additions, if you want screen scaling. The above provides the prerequisites for this (compiler stuff). 
