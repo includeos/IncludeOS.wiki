@@ -4,7 +4,7 @@ You can build IncludeOS (from bundle only) directly on a Mac by running [./etc/i
   * homebrew (OSX package manager - https://brew.sh)
   * /usr/local directory with write access
   * /usr/local/bin added to your PATH
-  * XCode CTL (Command Line Tools)  
+  * Xcode CTL (Command Line Tools)  
 
 If you wish to quickly test the installation perform the following steps:
 ```
