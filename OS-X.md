@@ -12,3 +12,17 @@ If you wish to quickly test the installation perform the following steps:
     $ make
     $ ../../etc/vboxrun.sh IncludeOS_Demo_Service.img
 ```
+
+## Developing on Mac OS X
+##### Building services
+To build services and run tests, LD_INC need to be set:
+```
+$ export LD_INC=$INCLUDEOS_INSTALL/bin/ld
+```
+
+##### Rebuilding IncludeOS
+To rebuild IncludeOS, AR_INC and OBJCOPY_INC need to be set (in addtion to LD_INC):
+```
+$ export AR_INC=$INCLUDEOS_INSTALL/bin/ar
+$ export OBJCOPY_INC=$INCLUDEOS_INSTALL/bin/objcopy
+```
