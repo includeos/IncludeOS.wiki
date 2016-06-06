@@ -10,6 +10,5 @@ If you wish to quickly test the installation perform the following steps:
 ```
     $ cd IncludeOS/examples/demo_service
     $ make
-    $ cd IncludeOS
-    $ ./etc/vboxrun.sh ./examples/demo_service/IncludeOS_Demo_Service.img
+    $ ../../etc/vboxrun.sh IncludeOS_Demo_Service.img
 ```
