@@ -1,6 +1,4 @@
-# Contributing to IncludeOS
-
-Feel free to [clone, edit and send pull-request](https://help.github.com/articles/using-pull-requests).
+You're very welcome to [clone, edit and send pull-request](https://help.github.com/articles/using-pull-requests).
 
 * Send any and all pull-requests to the [dev-branch](https://github.com/hioa-cs/IncludeOS/tree/dev). It's ok if it comes from your master branch.
 1. Do "one thing" pr. pull-request. This makes it possible to quickly see and understand what you've done.
