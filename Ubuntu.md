@@ -16,7 +16,7 @@ Once you have a system with the prereqs (virtual or not), you can choose a full 
     $ sudo apt-get install git
     $ git clone https://github.com/hioa-cs/IncludeOS
     $ cd IncludeOS
-    $ ./etc/install.sh
+    $ ./install.sh
 ```
 
 **Time:**
@@ -27,7 +27,7 @@ About a minute or two (On a 4-core Virtualbox Ubuntu VM, running on a 2015 MacBo
     $ sudo apt-get install git
     $ git clone https://github.com/hioa-cs/IncludeOS
     $ cd IncludeOS
-    $ ./install.sh
+    $ ./install.sh --all-source
 ```
 **The script will:**
 * Install all the tools required for building IncludeOS, and all libraries it depends on:
