@@ -26,3 +26,5 @@ To rebuild IncludeOS, AR_INC and OBJCOPY_INC need to be set (in addtion to LD_IN
 $ export AR_INC=$INCLUDEOS_INSTALL/bin/ar
 $ export OBJCOPY_INC=$INCLUDEOS_INSTALL/bin/objcopy
 ```
+
+*NOTE: `$INCLUDEOS_INSTALL` is used internally by the install scripts, and defaults to `~/IncludeOS_install` unless specified by you prior to the installation. We don't set the variable system-wide.*
