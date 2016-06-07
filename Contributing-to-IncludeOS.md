@@ -4,7 +4,7 @@ You're very welcome to [clone, edit and send pull-request](https://help.github.c
 1. Do "one thing" pr. pull-request. This makes it possible to quickly see and understand what you've done.
 2. Everything you commit will be under the same license as this repo and the copyright holders will retain the right to publish your commits under a different license.
 3. State what you have done in the commit message. Avoid general terms like "minor changes". Commit messages should also be short so pt. 1 is important.
-4. Avoid lots of reformatting and program changes in the same commit. If you're making drastic changes to a file, but mostly adding comments, reformatting, cleaning up etc., please do this in a separate commit and mark it as *reformatting*/*documentatation*. Otherwise github will light up the whole file and people that mostly / only care about the actual program changes will have a hard time finding them.
+4. Avoid lots of reformatting and program changes in the same commit. If you're making drastic changes to a file, but mostly adding comments, reformatting, cleaning up etc., please do this in a separate commit and mark it as *reformatting*/*documentation*. Otherwise github will light up the whole file and people that mostly / only care about the actual program changes will have a hard time finding them.
 5. Please don't redo the folder-structure - if you have suggestions for this, just post an issue explaining the benefits of your suggested structure.
 
 ### Consider making a standalone package!
