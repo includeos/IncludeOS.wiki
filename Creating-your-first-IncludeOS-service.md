@@ -10,6 +10,7 @@
     $ cd ~/my_service
     $ emacs service.cpp
     ... add your code
+    $ make
     $ ./run.sh my_service.img
 ```
 
