@@ -4,7 +4,7 @@ Send any and all pull-requests to the [dev-branch](https://github.com/hioa-cs/In
 
 1. Do "one thing" pr. pull-request. This makes it possible to quickly see and understand what you've done.
 
-2. Everything you commit will be under the same license as this repo and the copyright holders will retain the right to publish your commits under a different license.
+2. Everything you commit will be under the same license as this repository and the copyright holders of said repository will retain the right to publish your commits under a different license.
 
 3. State what you have done in the commit message. Avoid general terms like "minor changes". Commit messages should also be short so pt. 1 is important.
 
