@@ -1,6 +1,6 @@
 In order to run the tests that are created for IncludeOS there are some dependencies.
 
-##Dependencies
+##  Dependencies
 - httperf - Used for bombardment of http
 - arping - Used for bombardment of arp 
 - python-jsonchema - Python json support
@@ -9,7 +9,7 @@ In order to run the tests that are created for IncludeOS there are some dependen
 
 In order to install these packages quickly a puppet script has been created: [includeos-tools/puppet](https://github.com/includeos/includeos-tools/tree/master/puppet)
 
-##Running the tests
+## Running the tests
 In order to run all the tests issue the following commands:
 ```
 $ cd IncludeOS/test
@@ -18,7 +18,7 @@ $ ./test.py
 
 This will run the integration tests, unit tests, stress test and some miscellaneous tests.
 
-##Running only a certain test category
+## Running only a certain test category
 If only a certain test category is needed then this can be specified in the following way:
 ```
 $ ./test.py -t net
