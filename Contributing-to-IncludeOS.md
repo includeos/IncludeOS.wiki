@@ -18,9 +18,6 @@ Send any and all pull-requests to the [dev-branch](https://github.com/hioa-cs/In
 
 6. Please don't redo the folder-structure - if you have suggestions for this, just post an issue explaining the benefits of your suggested structure.
 
-### Consider making a standalone package!
-We're working on a GitHub-based package manager, much like [npm](https://www.npmjs.com/). Most new functionality from us will come out like separate packages - each with their own repository. This will help keep the IncludeOS core small, and easier to maintain. Clearly, we also want to gather everything in one place, and our upcoming package manager will be doing that. Meanwhile: If you do want make a package - just make it a separate GitHub-repo, and let us know about it. We'll link to it from here, until the package manager is ready.
-
 ## Issue tracker
 Post any issues not already mentioned, in the [issue tracker](https://github.com/hioa-cs/IncludeOS/issues). You can also post questions, not answered in the [FAQ](https://github.com/hioa-cs/IncludeOS/wiki/FAQ).
 
