@@ -15,7 +15,7 @@ Name: Your_IncludeOS_Service
 
 Type: Linux
 
-Version: Other Linux (32-bit)
+Version: Other Linux 2.6 / 3.x / 4.x (64-bit)
 
 Under **System** > **Motherboard**
 
